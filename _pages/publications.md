@@ -31,9 +31,3 @@ I developed two machine-learning tools for the Belle II calorimeter (ECL): a gen
 <p class="text-muted">To be submitted to Phys. Rev. Accel. Beams · 2026</p>
 
 A paper centred on spin-rotator simulations, to which I made supporting contributions. The polarized electron source it describes is the one I designed at KEK, and parts of its physics case and tracking simulations build on my studies and on measurements I made at KEK.
-
-### Proceedings of ICNFP 2026
-
-<p class="text-muted">On behalf of the Belle II Collaboration · 2026</p>
-
-Proceedings of my talk *Dark sector and τ lepton studies at Belle II*, which presented recent Belle II results. I am not an analyst on these analyses.
